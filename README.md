@@ -1,56 +1,26 @@
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px"> I'm Sams ZUBAYER Mridha</h1>
-<h3 align="center">git commit -m "Hello, I'm an Engineer & Data Analyst - Python , javaScript Enthusiast"</h3>
+# Hi, I'm Sams Zubayer Mridha
 
+M.S. student in Industrial Engineering (IMSE) at **Texas Tech University**, expected **May 2027**, based in Lubbock, Texas. I hold a B.S. in Electrical and Electronic Engineering and bring about seven years of work in data and research analysis, project engineering, and production and quality coordination.
 
+**Focus:** industrial and systems engineering · process improvement · data analysis with Excel, Python and SQL · transportation safety research (wrong-way driving countermeasures)
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=zubayer&label=Profile%20views&color=0e75b6&style=flat" alt="zubayer" /> </p>
+## Featured projects
 
+| Project | What it is |
+|---|---|
+| [IE Launchpad](https://github.com/zubayer/ie-launchpad) · [live](https://zubayer.github.io/ie-launchpad/) | Learning platform for industrial engineering: 494 concepts in 22 domains and 28 interactive simulators (control charts, DOE, LP/MILP, queueing, line balancing, OEE, FMEA, reliability), with machine-checked worked examples. React and TypeScript. |
+| [Weekly Schedule Builder](https://github.com/zubayer/schedule) · [live](https://zubayer.github.io/schedule/) | Shift scheduling web app: plan a Monday to Sunday schedule, flag double bookings and unassigned shifts, see staff on duty by hour and hours per employee, and send each person their hours. Optional cloud save and version history on Supabase (PostgreSQL). |
+| [Credit card default prediction](https://github.com/zubayer/DSML/tree/main/credit-card-default) | Compares logistic regression (Ridge, Lasso), a linear SVM and a random forest on 30,000 credit card clients with leak-free pipelines and 5-fold cross-validation. The random forest reaches a test ROC AUC of 0.7745. Python and scikit-learn. |
+| [US AI Data Center Build Tracker](https://github.com/zubayer/AiDataCenter) | Directory of 195 AI and hyperscale data center projects in 42 states, with an interactive map, an Excel tracker and a 49-page report. |
+| [Lean Green Belt Dojo](https://github.com/zubayer/leanquest-green-belt) | Study app for the IISE Lean Green Belt exam: 11 lessons, 213 practice questions, a timed mock exam and calculators for takt time, OEE and inventory days. |
+| [PLC Ladder Lab](https://github.com/zubayer/PLCLadderLogic) | Interactive ladder logic simulator for a bottle-filling conveyor, with scan-by-scan stepping, a TON timer and live I/O. |
 
-<p align="left"> <a href="https://twitter.com/aurthohin" target="blank"><img src="https://img.shields.io/twitter/follow/aurthohin?logo=twitter&style=for-the-badge" alt="aurthohin" /></a> </p>
+## Skills
 
-### Liked my GitHub:question::point_right: [Please share your ideas and Skills] 💰 💵 :sparkles:
+- **Industrial engineering:** process improvement, Lean, quality, engineering economics, project coordination
+- **Data and analysis:** Excel, Python (pandas, scikit-learn), SQL, R, SPSS, Cognos
+- **Engineering:** CAD, CNC, OSHA 30
 
-- 👨‍💻 All about me is at [My Website](https://zubayer.github.io)
+## Connect
 
-- 📝 Sometimes I write articles on [Medium](https://medium.com/@zubayer/)
-
-- 💬 Ask me about ``` var topics = [ "Python", "JavaScript", "Django", "Flask", "React"] ```
-
-- 📂 Planning for uphold MarketPlace of works [Gumroad](https://zubayer.gumroad.com/)
-
-- 📫 How to reach me **zubayer@pm.me**
-
-- 📄 Know about my work & experiences [My Resume](https://drive.google.com/file/d/1zvjZFYie53gqkrABC05Of-rORmfckYfR/view?usp=sharing)
-
-### What are my featured projects:question::rocket:
-<code>[100DaysOfCode](https://github.com/zubayer/100DaysOfCode)</code>:hourglass:     
-<code>[Face Mask Detection](https://github.com/zubayer/Face-Mask-Detection)</code>:mask:  
-<code>[Twitter Bot](https://github.com/zubayer/Twitter-Bot)</code>:robot:     
-
-### Wanna see my blogs:question::fire:
-<!-- BLOG-POST-LIST:START -->
-- [Want to Certified Goolgle Data Analytics](https://medium.com/)
-- [Using Python Mini Project Been Easy!](https://dev.to/zubayer/)
-- [Earned passive income by these methods?](https://medium.com/)
-- [How to Create a Kick-ass GitHub Profile that attracts Top Tech Jobs?](https://medium.com/geekculture/)
-- [Tricks that I use daily —  VS code editor](https://medium.com/coderbyte/)
-<!-- BLOG-POST-LIST:END -->
-
-### What can I help with:question::cyclone:
-<code>git commit -m "All about GitHub!"</code> :grin:
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/zubayer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="chandrikadeb7" height="30" width="40" /></a>
-<a href="https://dev.to/zubayer" target="blank"><img align="center" src="https://raw.githubusercontent.com/chandrikadeb7/github-profile-readme-generator/chandrikadeb7-devlogo/src/images/icons/Social/devto.svg" alt="chandrikadeb7" height="30" width="40" /></a>
-<a href="https://twitter.com/aurthohin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="chandrikadeb7" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/mridha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="chandrika-deb" height="30" width="40" /></a>
-<a href="https://instagram.com/zubayer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="chandrikadeb7" height="30" width="40" /></a>
-<a href="https://medium.com/@zubayer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@chandrikadeb7" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a><a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a><a href="https://www.numpy.org/" target="_blank"> <img src="https://github.com/gilbarbara/logos/blob/master/logos/numpy.svg" alt="c" width="40" height="40"/> </a><a href="https://www.jupyter.org/" target="_blank"> <img src="https://github.com/gilbarbara/logos/blob/master/logos/jupyter.svg" alt="jupyter" width="40" height="40"/> </a><a href="https://www.djangoproject.com/" target="_blank"> <img src="https://github.com/gilbarbara/logos/blob/master/logos/django.svg" alt="django" width="40" height="40"/> </a><a href="https://flask.palletsprojects.com/en/2.0.x/" target="_blank"> <img src="https://github.com/gilbarbara/logos/blob/master/logos/flask.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/><a href="https://www.mongodb.com/" target="_blank"> <img src="https://github.com/gilbarbara/logos/blob/master/logos/mongodb.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.elastic.co" target="_blank"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> <a href="https://www.gatsbyjs.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/gatsbyjs/gatsbyjs-icon.svg" alt="gatsby" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.postgresql.org/" target="_blank"> <img src="https://github.com/gilbarbara/logos/blob/master/logos/postgresql.svg" alt="postgre" width="40" height="40"/> </a </a> <a href="https://www.elastic.co/kibana" target="_blank"> <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="40" height="40"/> </a></a> <a href="https://kubernetes.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a></a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
-
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/zubayer"> <img align="center" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="chandrikadeb7" /></a></p>
+[LinkedIn](https://linkedin.com/in/mridha) · [Website](https://zubayer.github.io)
